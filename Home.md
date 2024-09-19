@@ -14,6 +14,9 @@ Duck, Duck, Go! is a game by [Ape Games](https://www.apegames.com/portfolio/duck
 * Obvious elements that could be hybridized
 
 ## Current project status
+September 19, 2024:
+* Starting to add gameplay elements and business use cases to Wiki
+
 September 16, 2024:
 * Wiki is starting up for documentation
 

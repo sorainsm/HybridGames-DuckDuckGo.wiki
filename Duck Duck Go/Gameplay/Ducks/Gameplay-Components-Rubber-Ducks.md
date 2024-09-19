@@ -1,6 +1,6 @@
 Each game comes with a random set of Rubber Ducks and one special duck (the [Bird Dog]()).
 
-Regular Rubber Ducks represent the [Players](../Stakeholders/Players.md) in the game.
+Regular Rubber Ducks represent the [Players](../../Stakeholders/Players.md) in the game.
 
 ## Duck Actions
 All ducks can:
