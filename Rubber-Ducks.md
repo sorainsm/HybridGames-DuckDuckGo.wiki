@@ -5,7 +5,7 @@ Regular Rubber Ducks represent the [[Players]] in the game.
 ## Duck Actions
 All ducks can:
 
-* [Move](Gameplay-Mechanics-Rubber-Ducks-Movement)
+* [Move](Movement-Mechanics)
 * [Collect buoy tokens]()
 
 In the [Advanced Variant](), ducks can also use an [Action Token]().
