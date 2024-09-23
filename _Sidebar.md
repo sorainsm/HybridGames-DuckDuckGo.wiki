@@ -6,6 +6,7 @@
 		<li><a href="https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Players">Players</a></li>
 	</ul>
 </details>
+
 ## [Gameplay](https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Gameplay-Home)
 <details>
   <summary>Mechanics</summary>
