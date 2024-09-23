@@ -8,7 +8,7 @@ Each card has a [Pattern](#Patterns) which represents the way the ducks move.
 
 ## Patterns
 Each card has a pattern that indicates how the duck will move. An example of a movement pattern is: <br>
-<img src="../Duck Duck Go/Gameplay/Card Patterns/54-space-four-face-two-choice-none.jpg" width="500"/>
+<img src="https://github.com/sorainsm/HybridGames-DuckDuckGo.wiki/Duck Duck Go/Gameplay/Card Patterns/54-space-four-face-two-choice-none.jpg" width="500"/>
 
 From examining the cards and deck we see:
 - All patterns have one <b>BLUE/BLACK HEXAGON</b> which indicates the Duck's current (i.e. starting) position.
