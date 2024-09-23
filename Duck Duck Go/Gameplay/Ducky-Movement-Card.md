@@ -6,15 +6,11 @@ Each card has a number from 1 to 54. These numbers determine the order in which 
 
 Each card has a [Pattern](#Patterns) which represents the way the ducks move.
 
-## Deck information
-
-|Total # of Cards| 54 |
-|----------------|----|
-
-
 ## Patterns
-Each card has a pattern that indicates how the duck will move.
+Each card has a pattern that indicates how the duck will move. An example of a movement pattern is: <br>
+<img src="../Duck Duck Go/Gameplay/Card Patterns/54-space-four-face-two-choice-none.jpg" width="500"/>
 
+From examining the cards and deck we see:
 - All patterns have one <b>BLUE/BLACK HEXAGON</b> which indicates the Duck's current (i.e. starting) position.
 - All patterns have one <b>PURPLE ARROW</b> which indicates the direction the Duck is facing.
 - All patterns have at least one <b>BEIGE HEXAGON</b> which indicates the space(s) where the Duck may move to.
@@ -25,4 +21,16 @@ Each card has a pattern that indicates how the duck will move.
 
 ### Specific Pattern Types
 
+|Pattern Name|Pattern Picture|Pattern Description|No. Spaces Moved|No. Facing Options|No. of Path Choices|
+|------------|---------------|-------------------|----------------|------------------|-------------------|
+|1|<img src="../Duck Duck Go/Gameplay/Card Patterns/01-space-one-face-all-choice-none.jpg" width="500"/>|Duck can move forward and face however they want|1|5|0|
 
+
+
+## Deck information
+
+|Total # of Cards| 54 |
+|----------------|----|
+
+
+## Business Use Cases Related to Movement (Based on Original Board Game)
