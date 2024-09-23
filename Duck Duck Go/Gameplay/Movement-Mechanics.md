@@ -9,9 +9,9 @@ Ducks move on the board based on the [pattern](Ducky-Movement-Card#Patterns) on 
 
 If a duck movement makes them collide with the edge of the board, another duck, or the drain (when they don't have three tokens), the ducks "bonk". When ducks bonk they stop moving and spin around to face away from whatever they bonked.
 
-If a duck crosses a [Buoy Space](Gameplay-Components-Tiles.md#Buoy) during their movement, they get that buoy's associated [Buoy Token](Gameplay-Components-Tokens#Buoy.md). If a duck ends their movement on a Buoy Space, the Player must immediately play another Ducky Movement Card.
+If a duck crosses a [Buoy Space](https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Tiles#Buoy-Spaces) during their movement, they get that buoy's associated [Buoy Token](Gameplay-Components-Tokens#Buoy.md). If a duck ends their movement on a Buoy Space, the Player must immediately play another Ducky Movement Card.
 
-If a duck crosses a [Starting Space]() during their movement, they are teleported to another Starting Space of their choosing. The Player can choose which direction their Duck faces on the new Starting Space. Player movement ends when teleported.
+If a duck crosses a [Starting Space](https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Tiles#Starting-Spaces) during their movement, they are teleported to another Starting Space of their choosing. The Player can choose which direction their Duck faces on the new Starting Space. Player movement ends when teleported.
 
 ## Business Use Cases Related to Movement (Based on Original Board Game)
 
@@ -30,11 +30,11 @@ If a duck crosses a [Starting Space]() during their movement, they are teleporte
 | Trigger Event | Duck hits an obstacle (i.e. Edge of Game board, Other Player Duck, or Drain) |
 | Procedure | 1. Player rotates Duck 180 degrees <br/> 2. Player stops movement |
 
-| <a name="buc-mv4">BUC-MV4</a> | Duck Teleports |
+| <a name="buc-mv4">BUC-MV4</a> | Duck teleports |
 | ----------------------------- | -------------- |
 | Trigger Event | Player crosses Starting Space during Movement |
 | Procedure | 1. Player selects another Starting Space <br/> 2. Player selects Duck orientation <br/> 3. Player places Duck at selected Starting Space in selected orientation.
 
 ## Ideas for Hybridizing
-* [[BUC-MV3]] is a candidate for entirely automating (becoming a product use case)
+* [BUC-MV3](#buc-mv3) is a candidate for entirely automating (becoming a product use case)
 * 

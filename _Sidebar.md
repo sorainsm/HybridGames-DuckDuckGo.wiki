@@ -1,10 +1,16 @@
 # Information Menu
 ## [Home](https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Home)
-
+<details>
+	<summary>Stakeholders</summary>
+	<ul>
+		<li><a href="https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Players">Players</a></li>
+	</ul>
+</details>
 ## [Gameplay](https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Gameplay-Home)
 <details>
   <summary>Mechanics</summary>
   <ul>
+    <li><a href="https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Gameplay-Setup">Setup</a></li>
     <li><a href="https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Movement-Mechanics">Movement</a></li>
   </ul>
 </details>
@@ -13,5 +19,7 @@
   <summary>Components</summary>
   <ul>
     <li><a href="https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Rubber-Ducks">Rubber Ducks</a></li>
+    <li><a href="https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Ducky-Movement-Card">Ducky Movement Cards</a></li>
+    <li><a href="https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Tiles">Tiles</a></li>
   </ul>
 </details>
