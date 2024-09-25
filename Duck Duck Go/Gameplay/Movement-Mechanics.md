@@ -18,12 +18,11 @@ If a duck crosses a [Starting Space](https://github.com/sorainsm/HybridGames-Duc
 | <a name="buc-mv1">BUC-MV1</a> | Player moves their Duck |
 | ----------------------------- | -------------------------|
 | Trigger Event | Player turn |
-| Procedure | 1. [Player](Players) reads their [[Ducky Movement Card]] <br/> 2. (Opt) If the [movement pattern](Ducky-Movement-Card#Patterns) has a choice, the Player selects their path <br/> 3. Player moves the Duck based on their pattern and path |
-
+| Procedure | 1. [Player](Players) reads their [[Ducky Movement Card]] <br/> 2. (Opt) If the [movement pattern](Ducky-Movement-Card#Patterns) has a choice, the Player selects their path <br/> 3. Player moves the Duck based on their pattern and path <br> 4. Player [discards their card](Card-Mechanics#buc-card6) |
 | <a name="buc-mv2">BUC-MV2</a> | Player gets extra move |
 | ----------------------------- | ----------------------- |
 | Trigger Event| Player ends movement on a Buoy |
-| Procedure | 1. [Player](Players) selects [[Ducky Movement Card]] from their hand <br/> 2. [Player moves their duck](#buc-mv1) |
+| Procedure | 1. [Player](Players) [plays additional card](Card-Mechanics#buc-card5)  <br/> 2. [Player moves their duck](#buc-mv1) |
 
 | <a name="buc-mv3">BUC-MV3</a> | Duck bonks |
 | ----------------------------- | ---------- |

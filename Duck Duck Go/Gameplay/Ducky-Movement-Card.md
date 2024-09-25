@@ -62,6 +62,3 @@ From examining the cards and deck we see:
 
 |Total # of Cards| 54 |
 |----------------|----|
-
-
-## Business Use Cases Related to Movement (Based on Original Board Game)

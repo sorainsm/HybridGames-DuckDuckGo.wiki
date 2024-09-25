@@ -13,6 +13,7 @@
   <ul>
     <li><a href="https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Gameplay-Setup">Setup</a></li>
     <li><a href="https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Movement-Mechanics">Movement</a></li>
+    <li><a href="https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Card-Mechanics">Cards</a></li>
   </ul>
 </details>
 

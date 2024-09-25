@@ -1,0 +1,42 @@
+This page captures all mechanics that have to do with the [[Ducky Movement Card]] decks.
+
+There are two decks in the game:
+- Draw Deck: holds cards that Players use to refill their hand during play
+- Discard Pile: holds cards that have been used by Players
+
+## Business Use Cases Related to Cards (Based on Original Board Game)
+| <a name="buc-card1">BUC-CARD1</a> | Player shuffles Draw Deck |
+| ----------------------------- | -------------------------|
+| Trigger Event | Start of Game OR Draw Deck is empty |
+| Procedure | 1. (Opt) Collect all [[Ducky Movement Card]] from the Discard Pile <br> 2. [Player](Players) shuffles [[Ducky Movement Card]] into Draw Deck |
+
+| <a name="buc-card2">BUC-CARD2</a> | Player deals initial hand from Deck |
+| ----------------------------- | -------------------------|
+| Trigger Event | Start of Game AND [Deck is shuffled](#buc-card1) |
+| Procedure | 1. Deal three [[Ducky Movement Card]] to each [Player](Players) from Draw Deck |
+
+| <a name="buc-card3">BUC-CARD3</a> | Player draws a Card from Draw Deck |
+| ----------------------------- | -------------------------|
+| Trigger Event | End of Round AND Player has fewer than 3 cards |
+| Procedure | 1. [Player](Players) takes one [[Ducky Movement Card]] from Draw Deck <br> 2. (Opt.) Repeat [BUC-CARD3](#buc-card3) if Player does not have 3 cards in hand. |
+
+| <a name="buc-card4">BUC-CARD4</a> | Player plays a Card from Hand |
+| ----------------------------- | -------------------------|
+| Trigger Event | Beginning of Round |
+| Procedure | 1. [Player](Players) chooses one [[Ducky Movement Card]] from hand <br> 2. Player places card face down. |
+
+| <a name="buc-card5">BUC-CARD5</a> | Player plays additional Card from Hand |
+| ----------------------------- | -------------------------|
+| Trigger Event | Player [movement](Movement-Mechanics) ends on Buoy |
+| Procedure | 1. [Player](Players) chooses one [[Ducky Movement Card]] from hand <br> 2. Player reveals card to table. |
+
+| <a name="buc-card6">BUC-CARD6</a> | Player discards Card |
+| ----------------------------- | -------------------------|
+| Trigger Event | End of Player Turn |
+| Procedure | 1. [Player](Players) places all used [[Ducky Movement Card]] into Discard Pile. <br> 2. (Opt) If it is the last player, [players redraw from the deck](#buc-card3) |
+
+
+
+## Ideas and Notes
+- Some of these BUCs are generic to all card games
+- Players noted that they like the thinking/reasoning that they are doing with the tangible cards.
