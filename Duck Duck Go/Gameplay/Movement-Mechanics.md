@@ -19,6 +19,7 @@ If a duck crosses a [Starting Space](https://github.com/sorainsm/HybridGames-Duc
 | ----------------------------- | -------------------------|
 | Trigger Event | Player turn |
 | Procedure | 1. [Player](Players) reads their [[Ducky Movement Card]] <br/> 2. (Opt) If the [movement pattern](Ducky-Movement-Card#Patterns) has a choice, the Player selects their path <br/> 3. Player moves the Duck based on their pattern and path <br> 4. Player [discards their card](Card-Mechanics#buc-card6) |
+
 | <a name="buc-mv2">BUC-MV2</a> | Player gets extra move |
 | ----------------------------- | ----------------------- |
 | Trigger Event| Player ends movement on a Buoy |
