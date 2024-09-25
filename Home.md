@@ -18,7 +18,7 @@ Duck, Duck, Go! is a game by [Ape Games](https://www.apegames.com/portfolio/duck
 ## Current project status
 September 25, 2024:
 * Added more BUC for card mechanics and fixed/linked them with the movement mechanics
-* Added information for tiles and game boards
+* Added information for tiles, game boards, and tokens
 * Added image to Home page of game
 
 September 23, 2024:

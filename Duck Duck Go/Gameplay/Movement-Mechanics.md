@@ -9,9 +9,9 @@ Ducks move on the board based on the [pattern](Ducky-Movement-Card#Patterns) on 
 
 If a duck movement makes them collide with the edge of the board, another duck, or the drain (when they don't have three tokens), the ducks "bonk". When ducks bonk they stop moving and spin around to face away from whatever they bonked.
 
-If a duck crosses a [Buoy Space](https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Tiles#Buoy-Spaces) during their movement, they get that buoy's associated [Buoy Token](Gameplay-Components-Tokens#Buoy.md). If a duck ends their movement on a Buoy Space, the Player must immediately play another Ducky Movement Card.
+If a duck crosses a [Buoy Space](Tiles#Buoy-Spaces) during their movement, they get that buoy's associated [Buoy Token](Tokens#Buoy-Tokens). If a duck ends their movement on a Buoy Space, the Player must immediately play another Ducky Movement Card.
 
-If a duck crosses a [Starting Space](https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Tiles#Starting-Spaces) during their movement, they are teleported to another Starting Space of their choosing. The Player can choose which direction their Duck faces on the new Starting Space. Player movement ends when teleported.
+If a duck crosses a [Starting Space](Tiles#Starting-Spaces) during their movement, they are teleported to another Starting Space of their choosing. The Player can choose which direction their Duck faces on the new Starting Space. Player movement ends when teleported.
 
 ## Business Use Cases Related to Movement (Based on Original Board Game)
 
@@ -22,7 +22,7 @@ If a duck crosses a [Starting Space](https://github.com/sorainsm/HybridGames-Duc
 
 | <a name="buc-mv2">BUC-MV2</a> | Player gets extra move |
 | ----------------------------- | ----------------------- |
-| Trigger Event| Player ends movement on a Buoy |
+| Trigger Event| Player ends movement on a [Buoy](Tiles#buoy-spaces) |
 | Procedure | 1. [Player](Players) [plays additional card](Card-Mechanics#buc-card5)  <br/> 2. [Player moves their duck](#buc-mv1) |
 
 | <a name="buc-mv3">BUC-MV3</a> | Duck bonks |
@@ -32,9 +32,14 @@ If a duck crosses a [Starting Space](https://github.com/sorainsm/HybridGames-Duc
 
 | <a name="buc-mv4">BUC-MV4</a> | Duck teleports |
 | ----------------------------- | -------------- |
-| Trigger Event | Player crosses Starting Space during Movement |
-| Procedure | 1. Player selects another Starting Space <br/> 2. Player selects Duck orientation <br/> 3. Player places Duck at selected Starting Space in selected orientation.
+| Trigger Event | Player enters [Starting Space](Tiles#starting-spaces) during Movement |
+| Procedure | 1. Player selects another [Starting Space](Tiles#starting-spaces) <br/> 2. Player selects Duck orientation <br/> 3. Player places Duck at selected [Starting Space](Tiles#starting-spaces) in selected orientation.|
+
+| <a name="buc-mv5">BUC-MV5</a> | Duck collects Token |
+| ----------------------------- | -------------- |
+| Trigger Event | Player enters [Buoy Space](Tiles#buoy-spaces) during Movement |
+| Procedure | 1. If it is the first time on this space, Player picks up [Buoy Token](Tokens#Buoy-Tokens)|
 
 ## Ideas for Hybridizing
-* [BUC-MV3](#buc-mv3) is a candidate for entirely automating (becoming a product use case)
-* 
+* [BUC-MV3](#buc-mv3) and [BUC-MV5](#buc-mv5) are candidates for entirely automating (becoming a product use case)
+	* These are also candidates for improving "Storytelling" aspect of gameplay

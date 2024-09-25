@@ -20,7 +20,8 @@ Play repeats in this loop until a player has collected all three buoy tokens and
 * [Rubber ducks](Rubber-Ducks)
 * [Bird Dog (and its control token)]
 * [Board tiles](Tiles)
-* [Buoy tokens]
+* [Gameboard](Gameboard)
+* [Buoy Token](Tokens#Buoy-Tokens)
 * [Ducky Movement Cards](Ducky-Movement-Card)
 * [Action Tokens]
 
