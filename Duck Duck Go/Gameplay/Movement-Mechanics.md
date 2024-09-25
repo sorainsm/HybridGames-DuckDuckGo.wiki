@@ -1,7 +1,7 @@
-Movement is an action taken by all ducks at least once per turn.
+Movement is an action taken by all [[Rubber Ducks]] at least once per turn.
 
 ## Original Board Game
-To make ducks move, [[Players]] secretly select a [[Ducky Movement Card]] from their hand and reveal the cards simultaneously at the beginning of the round.
+To make [[Rubber Ducks]] move, [[Players]] secretly select a [[Ducky Movement Card]] from their hand and reveal the cards simultaneously at the beginning of the round.
 
 Ducks move in order from lowest to highest card number.
 

@@ -1,16 +1,24 @@
-This page captures all mechanics that have to do with the [[Ducky Movement Card]] decks.
+This page captures all mechanics that have to do with the [[Ducky Movement Card]].
+
+## Original Board Game
+
+Cards are stored in either decks (i.e. a set of cards not yet accessible to the player) or a player's hand (i.e. the set of cards the player can access).
 
 There are two decks in the game:
-- Draw Deck: holds cards that Players use to refill their hand during play
-- Discard Pile: holds cards that have been used by Players
+- <b>Draw Deck</b>: holds cards that Players use to refill their hand during play
+- <b>Discard Pile</b>: holds cards that have been used by Players
+
+At the beginning of the game, all of the [[Ducky Movement Card]] are shuffled into the Draw Deck. [[Players]] are then dealt a number of cards from the Draw Deck based on the game variant (three for Beginners, and four for Advanced). The initial cards dealt to each Player is their Hand.
+
+For each round in the game, Players start by selecting a [[Ducky Movement Card]] and playing it face down in front of them. Once all Players have played a card, everyone simultaneously reveals their cards. The players then take turns moving their [[Rubber Ducks] in the order of lowest numerical value card to highest numerical value card. Once every player has moved, everyone draws back up to a three card hand.
 
 ## Business Use Cases Related to Cards (Based on Original Board Game)
-| <a name="buc-card1">BUC-CARD1</a> | Player shuffles Draw Deck |
+| <a name="buc-card1">BUC-CARD1</a> | Player shuffles Cards into Draw Deck |
 | ----------------------------- | -------------------------|
 | Trigger Event | Start of Game OR Draw Deck is empty |
 | Procedure | 1. (Opt) Collect all [[Ducky Movement Card]] from the Discard Pile <br> 2. [Player](Players) shuffles [[Ducky Movement Card]] into Draw Deck |
 
-| <a name="buc-card2">BUC-CARD2</a> | Player deals initial hand from Deck |
+| <a name="buc-card2">BUC-CARD2</a> | Player deals initial Hand from Draw Deck |
 | ----------------------------- | -------------------------|
 | Trigger Event | Start of Game AND [Deck is shuffled](#buc-card1) |
 | Procedure | 1. Deal three [[Ducky Movement Card]] to each [Player](Players) from Draw Deck |
@@ -30,13 +38,17 @@ There are two decks in the game:
 | Trigger Event | Player [movement](Movement-Mechanics) ends on Buoy |
 | Procedure | 1. [Player](Players) chooses one [[Ducky Movement Card]] from hand <br> 2. Player reveals card to table. |
 
-| <a name="buc-card6">BUC-CARD6</a> | Player discards Card |
+| <a name="buc-card6">BUC-CARD6</a> | Player discards Card|
 | ----------------------------- | -------------------------|
 | Trigger Event | End of Player Turn |
 | Procedure | 1. [Player](Players) places all used [[Ducky Movement Card]] into Discard Pile. <br> 2. (Opt) If it is the last player, [players redraw from the deck](#buc-card3) |
 
+| <a name="buc-card7">BUC-CARD7</a> | Player reveals Card |
+| ----------------------------- | -------------------------|
+| Trigger Event | All Players have [played a card](#buc-card4) |
+| Procedure | 1. [Player](Players) flips their [[Ducky Movement Card]] face up. |
 
 
 ## Ideas and Notes
 - Some of these BUCs are generic to all card games
-- Players noted that they like the thinking/reasoning that they are doing with the tangible cards.
+- Players noted that they like the thinking/reasoning that they are doing with the tangible cards. This involved turning cards to assist with spatial reasoning.

@@ -23,5 +23,6 @@
     <li><a href="https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Rubber-Ducks">Rubber Ducks</a></li>
     <li><a href="https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Ducky-Movement-Card">Ducky Movement Cards</a></li>
     <li><a href="https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Tiles">Tiles</a></li>
+    <li><a href="https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Gameboard">Gameboard</a></li>
   </ul>
 </details>
