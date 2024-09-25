@@ -28,9 +28,9 @@ Play repeats in this loop until a player has collected all three buoy tokens and
 ## Mechanics
 We have documented the mechanics for the game as their own pages. Each page follows the same structure: an explanation of the game mechanics, an explanation of the hybridization choice, and an explanation of the implementation of the hybridization. Below are links to each page.
 
-[Setup](Gameplay-Setup)
-[Duck Movement](Movement-Mechanics)
-[Cards](Card-Mechanics)
+* [Setup](Gameplay-Setup)
+* [Duck Movement](Movement-Mechanics)
+* [Cards](Card-Mechanics)
 
 
 <a name="top"></a>
