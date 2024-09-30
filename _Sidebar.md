@@ -27,3 +27,25 @@
     <li><a href="https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Tokens">Tokens</a></li>
   </ul>
 </details>
+
+## [Hybrid Adaptation](https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Hybrid-Home)
+<details> 
+    <summary>System</summary>
+    <ul>
+      <li><a href="https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/System-Overview">System Overview</a></li>
+    </ul>
+</details>
+
+<details> 
+    <summary>Software</summary>
+    <ul>
+      <li></li>
+    </ul>
+</details>
+
+<details> 
+    <summary>Hardware</summary>
+    <ul>
+      <li></li>
+    </ul>
+</details>

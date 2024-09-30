@@ -1,4 +1,4 @@
-Game boards are the combination and orientation of [[Tiles]] that make up the game space.
+Game boards are the combination and orientation of [Tiles](https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Tiles) that make up the game space.
 
 ## Examples of Valid Boards
 [Ape Games](https://www.apegames.com/portfolio/duck-duck-go/) provides several examples of valid gameboard configurations in their rulebook. These boards are divided into [Beginner](#beginner-boards), [Moderate](#moderate-boards), and [Advanced](#advanced-boards) configurations that imply different levels of difficulty.
@@ -37,14 +37,14 @@ Game boards are the combination and orientation of [[Tiles]] that make up the ga
 |<a name="advanced-4">A4</a>|<img src="https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Duck Duck Go/Gameplay/Boards/advanced-4.png"/>| 3 ||
 
 ## Qualities of a Valid Board
-While beginner players are told to use one of the [[Beginner Boards]], the Advanced variant tells players they can make their own configuration. From studying the [[Examples of Valid Boards]], [[Tiles]], and other rules, we have distilled some constraints/traits of valid board configurations.
+While beginner players are told to use one of the [Beginner Boards](#beginner-boards), the Advanced variant tells players they can make their own configuration. From studying the [Valid Boards](#examples-of-valid-boards), [Tiles](https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Tiles), and other rules, we have distilled some constraints/traits of valid board configurations.
 
 All valid game boards:
 - must have at least three starting spaces, and no more than four;
 - must have exactly one drain space;
 - must have exactly three buoy spaces;
 
-Based on these rules and the designed constraints of the [[Tiles]], we can infer:
+Based on these rules and the designed constraints of the [Tiles](https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Tiles), we can infer:
 - there must be a minimum of 7 tiles on a valid board (see [Beginner Board 4](#beginner-4))
 
 ## Ideas and Notes

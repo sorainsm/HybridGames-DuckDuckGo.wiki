@@ -1,20 +1,20 @@
 ## Beginner Gameplay
 ### Components Used
-* Rubber Ducks
-* Ducky Movement Cards
-* Buoy Tokens
-* Board tiles
+* [[Rubber Ducks]]
+* [Ducky Movement Cards](Ducky-Movement-Card)
+* [Buoy Tokens](Tokens#buoy-tokens)
+* [Board tiles](https://github.com/sorainsm/HybridGames-DuckDuckGo/wiki/Tiles)
 
 ### Setup Rules
 The itemized setup steps for the analog game is:
 
 1. Set up the board 
-	1. Select game board configuration
+	1. Select [game board configuration](Gameboard#examples-of-valid-boards)
 	2. Place tiles matching game board configuration
 	3. Place buoy tokens beside respective buoy
 2. Set up player hands
-	1. Shuffle Ducky Movement Cards
-	2. Deal 3 cards to each player
+	1. [Shuffle](Card-Mechanics#buc-card1) Ducky Movement Cards
+	2. [Deal](Card-Mechanics#buc-card2) 3 cards to each player
 3. Deciding turn order
 	1. Each player draws and reveals one card from the deck
 	2. Starting with highest card and proceeding clockwise, place Rubber Ducks on board
