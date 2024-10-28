@@ -48,6 +48,11 @@ For each round in the game, Players start by selecting a [[Ducky Movement Card]]
 | Trigger Event | All Players have [played a card](#buc-card4) |
 | Procedure | 1. [Player](Players) flips their [[Ducky Movement Card]] face up. |
 
+| <a name="buc-card8">BUC-CARD8</a> | Movement order determined |
+| ----------------------------- | -------------------------|
+| Trigger Event | All Players have [revealed a card](#buc-card7) |
+| Procedure | 1. [Player](Players) reads out the number on their revealed [[Ducky Movement Card]]. <br/> 2. Player turn order is determined in ascending order.|
+
 
 ## Ideas and Notes
 - Some of these BUCs are generic to all card games
